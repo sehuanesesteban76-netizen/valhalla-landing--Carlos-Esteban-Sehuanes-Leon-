@@ -216,7 +216,7 @@ img {
     border-color: var(--color-error);
 }
 
-/* Reusable section styles (to do about section and services section ) */
+/* Reusable section styles (to do about section and services section ) and in other sections */
 
 .section-container {
     max-width: var(--content-max-width);
@@ -238,6 +238,7 @@ img {
     border-radius: var(--radius-pill);
     font-weight: var(--font-weight-semibold);
 }
+
 /*These I will use with other sections*/
 .section-title {
     font-weight: var(--font-weight-bold);
@@ -306,4 +307,49 @@ img {
 .service-item h3 {
     font-weight: var(--font-weight-semibold);
     margin-bottom: var(--extra-small-space);
+}
+
+/* FAQ styles */
+
+.style-faq {
+    display: flex;
+    flex-direction: column;
+    gap: var(--extra-large-space);
+}
+
+.faq-item:first-child {
+    border-top: 1px solid var(--color-muted);
+}
+
+.faq-item {
+    border-bottom: 1px solid var(--color-muted);
+    padding: var(--medium-space) 0;
+    width: 100%;
+}
+
+.faq-item summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--medium-space);
+    list-style: none;
+    font-weight: var(--font-weight-semibold);
+    cursor: pointer;
+}
+
+.faq-item svg {
+    color: var(--color-accent);
+    flex-shrink: 0;
+}
+.faq-item p {
+    margin-top: var(--medium-space);
+}
+
+.faq-item summary:hover {
+    color: var(--color-accent);
+}
+
+.newsletter-content {
+    align-items: center;
+    text-align: center;
 }
