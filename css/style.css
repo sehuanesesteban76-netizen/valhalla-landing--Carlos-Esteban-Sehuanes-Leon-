@@ -1,0 +1,205 @@
+:root {
+    /* Colors */
+    --color-bg: #0D121C;
+    --color-surface: #1C2333;
+    --color-footer: #1E293B;
+    --color-accent: #D6F98A;
+    --color-text: #FFFFFF;
+    --color-muted: #8A93A6;
+    --color-on-accent: #0D121C;
+    --color-error: #FF6B6B;
+
+    /* Tipografia */
+    --font-family-base: "Inter", system-ui, sans-serif;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+    /*Space*/
+    --extra-small-space: 0.5rem;
+    --small-space: 0.75rem;
+    --medium-space: 1rem;
+    --large-space: 1.5rem;
+    --extra-large-space: 2rem;
+
+    /* Radius */
+    --radius-pill: 999px;
+    --radius-card: 24px;
+
+    /* Layout */
+    --content-max-width: 75rem;
+
+}
+
+/* Here I will reset the CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* My global styles */
+
+body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-family-base);
+    background-image:
+        radial-gradient(at top left,
+            transparent,
+            var(--color-bg) 65%),
+        repeating-linear-gradient(150deg,
+            rgba(255, 255, 255, 0.05) 0px,
+            rgba(255, 255, 255, 0.05) 1px,
+            transparent 1px,
+            transparent 40px),
+        radial-gradient(at top left,
+            rgba(214, 249, 138, 0.12),
+            transparent 65%);
+
+    background-size: 600px 600px;
+    background-repeat: no-repeat;
+}
+
+a {
+    color: var(--color-text);
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Header styles */
+
+.site-header {
+    padding: var(--medium-space);
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: var(--content-max-width);
+    margin: 0 auto;
+    width: 100%;
+    flex-wrap: wrap;
+
+}
+
+.brand {
+    color: var(--color-accent);
+    font-size: 1.5rem;
+    font-weight: var(--font-weight-bold);
+}
+
+.mobile-menu summary {
+    list-style: none;
+    padding: var(--extra-small-space) var(--medium-space);
+    border: 1px solid var(--color-accent);
+    border-radius: var(--radius-pill);
+}
+
+.mobile-menu summary:hover {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+.mobile-menu summary:focus-visible {
+    outline: 2px solid var(--color-accent);
+}
+
+.design-nav {
+    display: none;
+}
+
+.mobile-menu nav {
+    background-color: var(--color-surface);
+    padding: var(--medium-space);
+    border-radius: var(--radius-card);
+    margin-top: var(--small-space);
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: var(--medium-space);
+}
+
+.nav-list a {
+    color: var(--color-muted);
+    font-size: 0.875rem;
+    font-weight: var(--font-weight-semibold);
+}
+
+.nav-list a:hover {
+    color: var(--color-accent);
+}
+
+.nav-list a:focus-visible {
+    outline: 2px solid var(--color-accent);
+}
+
+/*Styles of my hero - Mobile*/
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--large-space);
+    max-width: var(--content-max-width);
+    margin: 0 auto;
+    padding: 4rem var(--medium-space);
+    text-align: center;
+}
+
+.hero h1 {
+    font-weight: var(--font-weight-bold);
+    margin-bottom: var(--medium-space);
+}
+
+.hero h1 span {
+    color: var(--color-accent);
+}
+
+.hero p {
+    color: var(--color-muted);
+    margin-bottom: var(--extra-large-space);
+}
+
+.subscription-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--small-space);
+    max-width: 25rem;
+    margin: 0 auto;
+
+}
+
+.subscription-form label {
+    display: none;
+}
+
+.subscription-form input {
+    padding: var(--medium-space);
+    background-color: transparent;
+    border: 1px solid var(--color-muted);
+    border-radius: var(--radius-pill);
+    color: var(--color-text);
+    font-family: var(--font-family-base);
+    width: 100%;
+}
+
+.subscription-form button {
+    background-color: var(--color-accent);
+    padding: var(--medium-space);
+    width: 100%;
+    color: var(--color-on-accent);
+    border: none;
+    border-radius: var(--radius-pill);
+    font-family: var(--font-family-base);
+    font-weight: var(--font-weight-semibold);
+}

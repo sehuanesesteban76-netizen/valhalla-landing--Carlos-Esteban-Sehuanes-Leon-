@@ -1,39 +1,68 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Valllhala</title>
+    <title>Valhalla</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/style.css">
 </head>
+
 <body>
     <header class="site-header" id="home">
-    <div class="header-inner">
-        <a class="brand" href="#home">Valhalla</a>
+        <div class="header-inner">
+            <span class="brand" href="#home">Valhalla</span>
 
-        <nav class="design-nav">
-            <ul class="nav-list">
-                <li><a href="#home">Inicio</a></li>
-                <li><a href="#about">Nosotros</a></li>
-                <li><a href="#services">Servicios</a></li>
-                <li><a href="#faq">Preguntas</a></li>
-                <li><a href="#testimonials">Testimonios</a></li>
-            </ul>
-        </nav>
-
-        <details class="mobile-menu">
-            <summary>Menú</summary>
-
-            <nav aria-label="Navegación principal">
+            <nav class="design-nav">
                 <ul class="nav-list">
-                    <li><a href="#home">Inicio</a></li>
-                    <li><a href="#about">Nosotros</a></li>
-                    <li><a href="#services">Servicios</a></li>
-                    <li><a href="#faq">Preguntas</a></li>
-                    <li><a href="#testimonials">Testimonios</a></li>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
                 </ul>
             </nav>
-        </details>
-    </div>
-</header>
+
+            <details class="mobile-menu">
+                <summary>Menú</summary>
+
+                <nav>
+                    <ul class="nav-list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                    </ul>
+                </nav>
+            </details>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>
+                <span>Smart solutions to grow</span>
+                your business online
+            </h1>
+
+            <p>
+                We audit your code, detect risks before they reach
+                production, and help you launch reliable software.
+            </p>
+
+            <form class="subscription-form">
+                <label for="hero-email">Email address</label>
+
+                <input type="email" id="hero-email" name="email" placeholder="example@gmail.com" required aria-label="Email address">
+
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+    </main>
 </body>
+
 </html>
