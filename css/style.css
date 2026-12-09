@@ -215,3 +215,95 @@ img {
 .subscription-form input:invalid:not(:placeholder-shown) {
     border-color: var(--color-error);
 }
+
+/* Reusable section styles (to do about section and services section ) */
+
+.section-container {
+    max-width: var(--content-max-width);
+    margin: 0 auto;
+    padding: var(--extra-large-space) var(--medium-space);
+}
+
+.section-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--medium-space);
+}
+
+.section-tag {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    padding: var(--extra-small-space) var(--medium-space);
+    border-radius: var(--radius-pill);
+    font-weight: var(--font-weight-semibold);
+}
+/*These I will use with other sections*/
+.section-title {
+    font-weight: var(--font-weight-bold);
+}
+
+.section-description {
+    color: var(--color-muted);
+}
+
+.image {
+    width: 100%;
+    border-radius: var(--radius-card);
+}
+
+/* About for styles */
+
+.style-about {
+    display: flex;
+    flex-direction: column;
+    gap: var(--extra-large-space);
+}
+
+.about-content a {
+    color: var(--color-accent);
+    font-weight: var(--font-weight-semibold);
+}
+
+.about-content a:hover {
+    text-decoration: underline;
+}
+
+.about-content a:focus-visible {
+    outline: 2px solid var(--color-accent);
+}
+
+/* Services styles */
+
+.style-services {
+    display: flex;
+    flex-direction: column;
+    gap: var(--extra-large-space);
+}
+
+.services-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--large-space);
+    list-style: none;
+}
+
+.service-item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--medium-space);
+    align-items: center;
+}
+
+.service-item img {
+    padding: var(--small-space);
+    background-color: var(--color-accent);
+    border-radius: var(--radius-pill);
+    width: 48px;
+    height: 48px;
+}
+
+.service-item h3 {
+    font-weight: var(--font-weight-semibold);
+    margin-bottom: var(--extra-small-space);
+}
