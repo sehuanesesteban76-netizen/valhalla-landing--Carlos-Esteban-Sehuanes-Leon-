@@ -112,3 +112,10 @@ Durante el desarrollo del proyecto utilice ChatGPT como herramienta de apoyo par
 ### Validacion W3C
 
 ![Validacion W3C](./assets/img/validation.png)
+
+## Sitios publicados
+
+
+- [Repositorio de GitHub](https://github.com/sehuanesesteban76-netizen/valhalla-landing--Carlos-Esteban-Sehuanes-Leon-)
+
+- [GitHub Pages - Valhalla Landing Page](https://sehuanesesteban76-netizen.github.io/valhalla-landing--Carlos-Esteban-Sehuanes-Leon-/)
