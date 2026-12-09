@@ -203,3 +203,15 @@ img {
     font-family: var(--font-family-base);
     font-weight: var(--font-weight-semibold);
 }
+
+.subscription-form input:focus {
+    outline: 2px solid var(--color-accent);
+}
+
+.subscription-form button:hover {
+    background-color: var(--color-text);
+}
+
+.subscription-form input:invalid:not(:placeholder-shown) {
+    border-color: var(--color-error);
+}
