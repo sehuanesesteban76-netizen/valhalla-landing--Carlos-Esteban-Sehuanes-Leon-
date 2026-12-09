@@ -1,39 +1,325 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Valllhala</title>
+    <title>Valhalla</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./css/style.css">
 </head>
+
 <body>
     <header class="site-header" id="home">
-    <div class="header-inner">
-        <a class="brand" href="#home">Valhalla</a>
+        <div class="header-inner">
+            <a class="brand" href="#home">Valhalla</a>
 
-        <nav class="design-nav">
-            <ul class="nav-list">
-                <li><a href="#home">Inicio</a></li>
-                <li><a href="#about">Nosotros</a></li>
-                <li><a href="#services">Servicios</a></li>
-                <li><a href="#faq">Preguntas</a></li>
-                <li><a href="#testimonials">Testimonios</a></li>
-            </ul>
-        </nav>
-
-        <details class="mobile-menu">
-            <summary>Menú</summary>
-
-            <nav aria-label="Navegación principal">
+            <nav class="design-nav">
                 <ul class="nav-list">
-                    <li><a href="#home">Inicio</a></li>
-                    <li><a href="#about">Nosotros</a></li>
-                    <li><a href="#services">Servicios</a></li>
-                    <li><a href="#faq">Preguntas</a></li>
-                    <li><a href="#testimonials">Testimonios</a></li>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
                 </ul>
             </nav>
-        </details>
-    </div>
-</header>
+
+            <details class="mobile-menu">
+                <summary>Menú</summary>
+
+                <nav>
+                    <ul class="nav-list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                    </ul>
+                </nav>
+            </details>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <h1>
+                <span>Smart solutions to grow</span>
+                your business online
+            </h1>
+
+            <p>
+                We audit your code, detect risks before they reach
+                production, and help you launch reliable software.
+            </p>
+
+            <form class="subscription-form">
+                <label for="hero-email">Email address</label>
+
+                <input type="email" id="hero-email" name="email" placeholder="example@gmail.com" required
+                    aria-label="Email address">
+
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+
+        <section class="style-about section-container" id="about">
+
+            <div class="about-content section-content">
+
+                <span class="section-tag">About Us</span>
+
+                <h2 class="section-title">The best place to audit your software</h2>
+
+                <p class="section-description">
+                    We combine human reviews and automated tools to find
+                    bugs, vulnerabilities, and technical debt. We deliver
+                    a clear report with priorities and concrete steps
+                    to fix them.
+                </p>
+
+                <a href="#services">Learn more →</a>
+
+            </div>
+
+            <img class="image" src="./assets/img/personComputer.png" alt="Developer working on a computer">
+
+        </section>
+
+
+        <section class="style-services section-container" id="services">
+
+            <div class="services-content section-content">
+
+                <span class="section-tag">How it works</span>
+
+                <h2 class="section-title">Supporting teams across Latin America</h2>
+
+                <p class="section-description">
+                    Startups, agencies, and IT departments trust us
+                    to keep their software healthy as they grow.
+                </p>
+            </div>
+
+            <ul class="services-list">
+                <li class="service-item">
+                    <img src="./assets/icons/publishing.svg" alt="">
+                    <div>
+                        <h3>Publishing</h3>
+                        <p class="section-description">
+                            Plan, review, and publish each release
+                            with automated quality controls.
+                        </p>
+                    </div>
+                </li>
+
+                <li class="service-item">
+                    <img src="./assets/icons/analytics.svg" alt="">
+                    <div>
+                        <h3>Analytics</h3>
+                        <p class="section-description">
+                            Measure your application's performance
+                            and receive easy-to-understand reports.
+                        </p>
+                    </div>
+                </li>
+
+                <li class="service-item">
+                    <img src="./assets/icons/support.svg" alt="">
+                    <div>
+                        <h3>Support</h3>
+                        <p class="section-description">
+                            A dedicated auditor answers your questions
+                            and reviews every finding with you.
+                        </p>
+                    </div>
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <section class="style-faq section-container" id="faq">
+
+            <div class="faq-content section-content">
+
+                <details class="faq-item">
+                    <summary>How do I sign up for the service?
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                            <path d="M12 5v14" />
+                            <path d="M5 12h14" />
+                        </svg>
+                    </summary>
+
+                    <p class="section-description">
+                        Leave us your email and an advisor will contact
+                        you within 24 hours.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>What should I prepare before getting started?
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                            <path d="M12 5v14" />
+                            <path d="M5 12h14" />
+                        </svg>
+                    </summary>
+
+                    <p class="section-description">
+                        Read-only access to your repository and a brief
+                        description of your product.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Does my company need its own technical team?
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                            <path d="M12 5v14" />
+                            <path d="M5 12h14" />
+                        </svg>
+                    </summary>
+
+                    <p class="section-description">
+                        No. Our report is designed so that anyone in
+                        the company can understand the priorities.
+                    </p>
+                </details>
+
+            </div>
+
+            <div class="newsletter-content section-content">
+
+                <h2 class="section-title">How can we help you?</h2>
+
+                <p class="section-description">
+                    Subscribe to our newsletter and receive updates
+                    on security and best practices.
+                </p>
+
+                <form class="subscription-form">
+
+                    <label for="newsletter-email">Email address</label>
+
+                    <input type="email" id="newsletter-email" name="email" aria-label="Email address"
+                        placeholder="Enter your email" required>
+
+                    <button type="submit">Subscribe</button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <section class="style-testimonials section-container" id="testimonials">
+
+            <div class="testimonials-content section-content">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What our clients say</h2>
+            </div>
+
+            <div class="testimonials-carousel">
+
+                <article class="testimonial-card" id="testimonial-1">
+
+                    <div class="client-info">
+
+                        <img src="./assets/img/Amelia.png" alt="">
+
+                        <div>
+                            <h3>Amelia Ortiz</h3>
+                            <p class="section-description">General Manager</p>
+                        </div>
+
+                    </div>
+                    <p>
+                        They found problems in one week that we had
+                        missed for months. The report was very clear.
+                    </p>
+
+
+                </article>
+
+                <article class="testimonial-card" id="testimonial-2">
+
+                    <div class="client-info">
+
+                        <img src="./assets/img/jacobo.png" alt="">
+
+                        <div>
+                            <h3>Jacobo Restrepo</h3>
+                            <p class="section-description">CTO</p>
+                        </div>
+
+                    </div>
+                    <p>
+                        Their review helped us launch the new version
+                        without incidents. Now we audit every quarter.
+                    </p>
+
+
+                </article>
+
+                <article class="testimonial-card" id="testimonial-3">
+
+                    <div class="client-info">
+
+                        <img src="./assets/img/mariana.png" alt="">
+
+                        <div>
+                            <h3>Mariana Quintero</h3>
+                            <p class="section-description">Product Lead</p>
+                        </div>
+
+                    </div>
+                    <p>
+                        Finally, a technical report that the entire team
+                        understands. The priorities were clear from day one.
+                    </p>
+
+                </article>
+
+            </div>
+
+            <nav class="carousel-indicators" aria-label="Testimonials navigation">
+
+                <a href="#testimonial-1"></a>
+
+                <a href="#testimonial-2"></a>
+
+                <a href="#testimonial-3"></a>
+
+            </nav>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-inner">
+
+            <p>© 2026 Valhalla. All rights reserved.</p>
+
+            <nav class="footer-nav" aria-label="Footer navigation">
+
+                <ul class="footer-list">
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#home">Back to top ↑</a></li>
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </footer>
 </body>
+
 </html>
